@@ -1,0 +1,21 @@
+---
+import Booking from '../components/Booking.astro';
+import Clinic from '../components/Clinic.astro';
+import FirstVisit from '../components/FirstVisit.astro';
+import Hero from '../components/Hero.astro';
+import Treatments from '../components/Treatments.astro';
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout
+	title="Lume Odontologia · Dentista em Peruíbe"
+	description="Clínica odontológica em Peruíbe: limpeza, clareamento, implantes, alinhadores e atendimento infantil. Agende sua avaliação."
+>
+	<main>
+		<Hero />
+		<Treatments />
+		<FirstVisit />
+		<Clinic />
+		<Booking />
+	</main>
+</PageLayout>
